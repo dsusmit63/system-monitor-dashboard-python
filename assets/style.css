@@ -1,0 +1,15 @@
+.main {
+    background-color: #0f172a;
+}
+
+.dashboard-title {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 40px;
+}
+
+.stMetric {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+}
